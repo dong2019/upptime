@@ -5,13 +5,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/ddw2019.com.ico",
     "slug": "blog-of-dongdong",
     "status": "down",
-    "uptime": "99.25%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.62%",
-    "uptimeYear": "98.55%",
+    "uptime": "99.24%",
+    "uptimeDay": "94.16%",
+    "uptimeWeek": "99.17%",
+    "uptimeMonth": "97.42%",
+    "uptimeYear": "98.53%",
     "time": 2144,
-    "timeDay": 1609,
+    "timeDay": 2000,
     "timeWeek": 1784,
     "timeMonth": 2164,
     "timeYear": 2092,
@@ -93,7 +93,8 @@
       "2026-09-26": 395,
       "2026-10-13": 443,
       "2026-11-23": 509,
-      "2026-11-27": 535
+      "2026-11-27": 535,
+      "2026-12-18": 84
     }
   }
 ]
