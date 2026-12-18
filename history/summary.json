@@ -4,17 +4,17 @@
     "url": "https://ddw2019.com",
     "icon": "https://icons.duckduckgo.com/ip3/ddw2019.com.ico",
     "slug": "blog-of-dongdong",
-    "status": "down",
-    "uptime": "99.24%",
-    "uptimeDay": "94.16%",
-    "uptimeWeek": "99.17%",
-    "uptimeMonth": "97.42%",
-    "uptimeYear": "98.53%",
-    "time": 2144,
-    "timeDay": 2000,
-    "timeWeek": 1784,
-    "timeMonth": 2164,
-    "timeYear": 2092,
+    "status": "up",
+    "uptime": "99.22%",
+    "uptimeDay": "75.07%",
+    "uptimeWeek": "96.44%",
+    "uptimeMonth": "96.80%",
+    "uptimeYear": "98.48%",
+    "time": 2143,
+    "timeDay": 1793,
+    "timeWeek": 1762,
+    "timeMonth": 2130,
+    "timeYear": 2091,
     "dailyMinutesDown": {
       "2025-12-19": 16,
       "2025-12-21": 15,
@@ -94,7 +94,7 @@
       "2026-10-13": 443,
       "2026-11-23": 509,
       "2026-11-27": 535,
-      "2026-12-18": 84
+      "2026-12-18": 359
     }
   }
 ]
